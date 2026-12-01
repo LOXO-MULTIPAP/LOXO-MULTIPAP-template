@@ -22,6 +22,7 @@ Notas:
 - Si hay `.zenodo.json`, Zenodo usa solo ese fichero e ignora `CITATION.cff`. `CITATION.cff` sirve para el botón *Cite this repository* de GitHub. Mantén los dos coherentes.
 - La financiación (ISCIII) va en el párrafo final de la descripción. Tras la primera release, comprueba en Zenodo que el campo *Funding* está vinculado; si no, añádelo a mano (Edit).
 - `data/processed/` está excluido de git por defecto: nunca subas datos personales o de salud individuales a un repositorio público.
+- La sección **Workflow** del README es opcional: describe los pasos del análisis y qué script hace cada uno. Puedes usar el diagrama Mermaid que trae (GitHub lo dibuja solo) o una imagen hecha en draw.io guardada en `docs/`.
 - Todo el código va en `src/`, sea cual sea el lenguaje.
 - Excepción: si tu repositorio es un paquete de R, sigue la estructura estándar de paquetes (código en R/, DESCRIPTION, NAMESPACE); en ese caso esta plantilla solo te sirve para README.md, .zenodo.json, CITATION.cff y LICENSE.
 
