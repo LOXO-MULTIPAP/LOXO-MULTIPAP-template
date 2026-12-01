@@ -47,9 +47,9 @@ flowchart LR
 
 | Step | Script | Input | Output |
 |---|---|---|---|
-| 1. CDM validation | `src/01_[script].R` | `data/raw/` | [Validation report] |
-| 2. Data cleaning | `src/02_[script].R` | `data/raw/` | `data/processed/[file]` |
-| 3. Variable construction | `src/03_[script].R` | `data/processed/[file]` | `data/processed/[file]` |
+| 1. Data cleaning | `src/01_[script].R` | `data/raw/` | `data/processed/[file]` |
+| 2. Variable construction | `src/02_[script].R` | `data/processed/[file]` | `data/processed/[file]` |
+| 3. CDM validation | `src/03_[script].R` | `data/raw/` | [Validation report] |
 | 4. Analysis | `src/04_[script].R` | `data/processed/[file]` | `outputs/` |
 
 ## Requirements
