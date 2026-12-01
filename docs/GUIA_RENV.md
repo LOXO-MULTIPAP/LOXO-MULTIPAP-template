@@ -2,7 +2,7 @@
 
 [renv](https://rstudio.github.io/renv/) guarda las versiones exactas de los paquetes de R de tu proyecto en un archivo, `renv.lock`. Cualquier persona puede instalar esas mismas versiones y obtener los mismos resultados.
 
-## Paso a paso
+## Workflow
 
 ```mermaid
 flowchart LR
