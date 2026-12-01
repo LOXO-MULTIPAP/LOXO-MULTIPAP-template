@@ -29,8 +29,3 @@ flowchart LR
 - **Subir la carpeta `renv/library/`**: no hace falta (y pesa mucho); basta con `renv.lock`.
 - **Versión de R distinta**: `renv.lock` registra la versión de R usada; indícala también en *Requirements* del README.
 
-## Para saber más (viñetas oficiales)
-
-- [Introduction to renv](https://rstudio.github.io/renv/articles/renv.html)
-- [Collaborating with renv](https://rstudio.github.io/renv/articles/collaborating.html)
-- [Using renv with Docker](https://rstudio.github.io/renv/articles/docker.html)
