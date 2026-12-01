@@ -26,10 +26,20 @@ Notas:
 - Todo el código va en `src/`, sea cual sea el lenguaje.
 - Excepción: si tu repositorio es un paquete de R, sigue la estructura estándar de paquetes (código en R/, DESCRIPTION, NAMESPACE); en ese caso esta plantilla solo te sirve para README.md, .zenodo.json, CITATION.cff y LICENSE.
 
-## 3. Entorno reproducible
+## 3. Entorno reproducible (obligatorio)
 
-- **R**: ejecuta `renv::init()` al empezar y `renv::snapshot()` antes de cada release. Sube `renv.lock`, `renv/activate.R` y `.Rprofile`.
-- **Python**: `conda env export --from-history > environment.yml` (o un `requirements.txt` con versiones fijadas).
+Todo repositorio debe incluir **un archivo de dependencias** con las versiones exactas de los paquetes usados. Sin él no se puede reproducir el análisis ni construir una imagen Docker. El nombre del archivo puede variar según el caso:
+
+| Caso | Archivo de dependencias |
+|---|---|
+| Solo R | `renv.lock` (generado con renv) |
+| Solo Python | `environment.yml` (conda) o `requirements.txt` (pip, con versiones fijadas) |
+| Varios lenguajes o Docker | Un único archivo conda que reúna R y Python (p. ej. `env_proyect.yml` en CDMBuilder) |
+
+Indica en la sección *Requirements* del README qué archivo usas.
+
+- **R**: usa renv. Guía paso a paso en [`docs/GUIA_RENV.md`](GUIA_RENV.md). Sube `renv.lock`, `renv/activate.R` y `.Rprofile`.
+- **Python**: trabaja en un entorno separado (venv o conda) y exporta las dependencias antes de cada release: `conda env export --from-history > environment.yml` o `pip freeze > requirements.txt`.
 
 ## 4. Activar Zenodo (una sola vez por repositorio)
 
