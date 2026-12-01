@@ -38,9 +38,9 @@ INSTRUCCIONES (borrar este bloque al crear tu repositorio)
 
 ```mermaid
 flowchart LR
-    A[Source data] --> B[CDM validation]
-    B --> C[Data cleaning]
-    C --> D[Variable construction]
+    A[Source data] --> B[Data cleaning]
+    B --> C[Variable construction]
+    C --> D[CDM validation]
     D --> E[Analysis]
     E --> F[Tables and figures]
 ```
