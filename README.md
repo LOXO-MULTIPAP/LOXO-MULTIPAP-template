@@ -27,6 +27,31 @@ INSTRUCCIONES (borrar este bloque al crear tu repositorio)
 | `outputs/` | Final results (figures, tables) |
 | `docs/` | Documentation |
 
+## Workflow (optional)
+
+<!-- Optional: keep this section if the repository has several steps; delete it otherwise.
+     Edit the diagram and the table to match your scripts. The diagram and the table are 
+     only an EXAMPLE: replace the steps, scripts, inputs and outputs with your own, 
+     or delete the table and keep only the diagram. You can also use a draw.io
+     image instead: save workflow.drawio and workflow.png in docs/ and replace the
+     mermaid block with: ![Workflow](docs/workflow.png) -->
+
+```mermaid
+flowchart LR
+    A[Source data] --> B[CDM validation]
+    B --> C[Data cleaning]
+    C --> D[Variable construction]
+    D --> E[Analysis]
+    E --> F[Tables and figures]
+```
+
+| Step | Script | Input | Output |
+|---|---|---|---|
+| 1. CDM validation | `src/01_[script].R` | `data/raw/` | [Validation report] |
+| 2. Data cleaning | `src/02_[script].R` | `data/raw/` | `data/processed/[file]` |
+| 3. Variable construction | `src/03_[script].R` | `data/processed/[file]` | `data/processed/[file]` |
+| 4. Analysis | `src/04_[script].R` | `data/processed/[file]` | `outputs/` |
+
 ## Requirements
 
 - [R ≥ 4.x / Python ≥ 3.x]
