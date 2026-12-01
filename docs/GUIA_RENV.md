@@ -2,10 +2,10 @@
 
 [renv](https://rstudio.github.io/renv/) guarda las versiones exactas de los paquetes de R de tu proyecto en un archivo, `renv.lock`. Cualquier persona puede instalar esas mismas versiones y obtener los mismos resultados.
 
-## El flujo en un vistazo
+## Paso a paso
 
 ```mermaid
-flowchart TD
+flowchart LR
     A["1. renv::init()<br/>(una vez, al empezar)"] --> B["2. Trabajar con normalidad<br/>install.packages(...)"]
     B --> C["3. renv::snapshot()<br/>(guarda versiones en renv.lock)"]
     C --> D["4. Subir a GitHub<br/>renv.lock, renv/activate.R, .Rprofile"]
@@ -13,8 +13,6 @@ flowchart TD
     E --> F["Mismo entorno,<br/>mismos resultados"]
     C -.->|"¿instalas o actualizas paquetes?"| B
 ```
-
-## Paso a paso
 
 | Paso | Quién | Comando | Qué hace |
 |---|---|---|---|
