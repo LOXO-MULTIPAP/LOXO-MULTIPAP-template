@@ -56,6 +56,7 @@ flowchart LR
 
 - [R ≥ 4.x / Python ≥ 3.x]
 - [Other software and versions, if any]
+- **Dependency file (mandatory):** [`renv.lock` / `environment.yml` / `requirements.txt` / other, e.g. `env_project.yml`] — lists the exact versions of all packages used. See "How to reproduce" below.
 
 ## How to reproduce
 
